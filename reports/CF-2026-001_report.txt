@@ -1,0 +1,28 @@
+
+FRAUDTRACE INVESTIGATION REPORT
+================================
+
+Case ID: CF-2026-001
+Investigator: Virbhadrasinh Jadeja
+Evidence: transactions.csv
+
+Total Transactions: 10
+Transaction Volume: INR 431,500.00
+Flagged Transactions: 3
+High Risk Transactions: 1
+
+Evidence SHA-256:
+66b61cd20c109867c1e0835503311ef37a83afbf1807f46f3970c5c9d5212ca4
+
+INVESTIGATION FINDINGS
+---------------------
+transaction_id sender receiver  amount risk_level                                              risk_reason
+        TXN006 ACC106   ACC999   49500     MEDIUM                       Multiple senders within 10 minutes
+        TXN007 ACC999   ACC888  140000       HIGH High-value transaction, Rapid movement of received funds
+        TXN010 ACC888   ACC777  135000     MEDIUM                                   High-value transaction
+
+LIMITATIONS
+-----------
+Educational simulation using rule-based detection.
+Risk indicators require further investigation.
+Flagged transactions are not proof of fraud.
